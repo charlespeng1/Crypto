@@ -1,0 +1,7 @@
+{
+  "wSBUX": "0x0000000000000000000000000000000000000000",
+  "wDELTA": "0x0000000000000000000000000000000000000000",
+  "LoyaltySwap": "0x0000000000000000000000000000000000000000",
+  "chainId": "31337",
+  "_note": "Run 'npm run deploy:local' to populate with real addresses"
+}

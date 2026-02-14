@@ -1,0 +1,218 @@
+.app {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  font-size: 2rem;
+  background: linear-gradient(135deg, #00704a, #003a70);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  color: #8b949e;
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.wallet-info {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 20px;
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
+.connect-btn {
+  margin-top: 1rem;
+  padding: 0.75rem 2rem;
+  background: linear-gradient(135deg, #00704a, #003a70);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.connect-btn:hover {
+  opacity: 0.85;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #30363d;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 0.75rem;
+  background: #161b22;
+  color: #8b949e;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tabs button.active {
+  background: #21262d;
+  color: #e6edf3;
+  font-weight: 600;
+}
+
+/* Panels */
+.panel {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.input-group {
+  margin-bottom: 1rem;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.85rem;
+  color: #8b949e;
+  margin-bottom: 0.35rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.75rem;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  color: #e6edf3;
+  font-size: 1.1rem;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #58a6ff;
+}
+
+.swap-arrow {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #8b949e;
+  padding: 0.25rem 0;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.swap-arrow:hover {
+  transform: scale(1.2);
+}
+
+.preview {
+  font-size: 0.85rem;
+  color: #8b949e;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.action-btn {
+  width: 100%;
+  padding: 0.85rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.action-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.action-btn.swap {
+  background: linear-gradient(135deg, #00704a, #003a70);
+  color: #fff;
+}
+
+.action-btn.liquidity {
+  background: linear-gradient(135deg, #6e40c9, #003a70);
+  color: #fff;
+}
+
+.action-btn.remove {
+  background: #da3633;
+  color: #fff;
+  margin-top: 0.75rem;
+}
+
+/* Pool Info */
+.pool-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.pool-stat {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.pool-stat .label {
+  font-size: 0.75rem;
+  color: #8b949e;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pool-stat .value {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 0.25rem;
+}
+
+.pool-stat .value.green { color: #3fb950; }
+.pool-stat .value.blue  { color: #58a6ff; }
+
+.status-msg {
+  text-align: center;
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.status-msg.success { color: #3fb950; }
+.status-msg.error   { color: #f85149; }
+
+.footer {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 0.8rem;
+  color: #484f58;
+}
+
+.direction-label {
+  font-size: 0.8rem;
+  color: #8b949e;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
